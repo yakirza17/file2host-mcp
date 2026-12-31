@@ -1,0 +1,14 @@
+{
+  "name": "file2host",
+  "version": "1.2.0",
+  "description": "File sharing by link with File2Host (f2h.io): upload a file and get a share link, organize folders, receive files from others, send encrypted.",
+  "mcpServers": {
+    "f2h": {
+      "httpUrl": "https://api.f2h.io/mcp",
+      "oauth": {
+        "enabled": true,
+        "clientId": "https://api.f2h.io/oauth/apps/gemini-cli.json"
+      }
+    }
+  }
+}

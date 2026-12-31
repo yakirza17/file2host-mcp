@@ -1,0 +1,15 @@
+{
+  "name": "file2host",
+  "description": "File2Host (f2h.io) for Claude Code: send and receive files by link.",
+  "owner": {
+    "name": "File2Host",
+    "url": "https://f2h.io"
+  },
+  "plugins": [
+    {
+      "name": "file2host",
+      "source": "./",
+      "description": "File sharing by link with File2Host (f2h.io): upload a file of any size your plan allows and get a share link, organize and share folders, receive files from others, send end-to-end encrypted, and download File2Host links on paid plans."
+    }
+  ]
+}

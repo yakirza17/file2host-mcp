@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "f2h": {
+      "type": "http",
+      "url": "https://api.f2h.io/mcp"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "file2host",
+  "description": "File sharing by link with File2Host (f2h.io): upload a file of any size your plan allows and get a share link, organize and share folders, receive files from others, send end-to-end encrypted, and download File2Host links on paid plans.",
+  "version": "1.2.0",
+  "author": {
+    "name": "File2Host",
+    "email": "support@file2host.com"
+  },
+  "homepage": "https://f2h.io/en/agents",
+  "repository": "https://github.com/yakirza17/file2host-mcp",
+  "license": "MIT",
+  "keywords": ["file sharing", "upload", "share link", "receive files", "encrypted", "mcp"],
+  "logo": "assets/logo.png"
+}

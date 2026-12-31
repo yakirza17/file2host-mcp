@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "f2h": {
+      "url": "https://api.f2h.io/mcp",
+      "auth": {
+        "CLIENT_ID": "https://api.f2h.io/oauth/apps/cursor.json"
+      }
+    }
+  }
+}
